@@ -119,6 +119,23 @@ body {
   color: var(--bg);
 }
 
+/* Shopping Card */
+.shopping-card {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  height: 100vh;
+  width: 35rem;
+  padding: 0 1.5rem;
+  background-color: #fff;
+  color: var(--primary);
+}
+
+.shopping-card img {
+  height: 6rem;
+  border-radius: 50%;
+}
+
 /* Hiro Section */
 .hero {
   min-height: 100vh;
@@ -289,8 +306,55 @@ body {
 }
 
 .products .product-icons a {
-  
+  width: 4rem;
+  height: 4rem;
+  color: #fff;
+  margin: 0.3rem;
+  border: 1px solid #666;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
+
+.products .product-icons a:hover {
+  background-color: var(--primary);
+  border: 1px solid var(--primary);
+}
+
+.products .product-image {
+  padding: 1rem 0;
+}
+
+.products .product-image img {
+  height: 25rem;
+}
+
+.products .product-content h3 {
+  font-size: 2rem;
+}
+
+.products .product-stars {
+  font-size: 1.7rem;
+  padding: 0.8rem;
+  color: var(--primary);
+}
+
+.products .product-stars .star-full{
+  fill: var(--primary);
+}
+
+.products .product-price {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.products .product-price span {
+  text-decoration: line-through;
+  font-weight: lighter;
+  font-size: 1rem;
+}
+
 
 /* Contact Section */
 .contact .row {
